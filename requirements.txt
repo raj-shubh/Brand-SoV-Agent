@@ -1,0 +1,13 @@
+streamlit
+pandas
+plotly
+google-api-python-client
+google-auth
+transformers
+torch
+serpapi
+snscrape
+google-search-results
+python-dotenv
+textblob
+tweepy
